@@ -4,7 +4,7 @@ An interactive dashboard that shows which U.S. counties live longer or shorter t
 
 ![Dashboard overview](docs/dashboard.png)
 
-[Demo video](https://youtu.be/2g5Fp85yHqE)
+**[Open the live dashboard](https://oupsssc.github.io/life-expectancy-dashboard/)** | [Demo video](https://youtu.be/2g5Fp85yHqE)
 
 ## What it does
 
