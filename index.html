@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Life Expectancy Beyond Socioeconomic Status</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://d3js.org/d3.v7.min.js"></script>
+</head>
+<body>
+  <header>
+    <div class="title-block">
+      <h1>Life Expectancy Beyond Socioeconomic Status</h1>
+    </div>
+    <div class="header-right">
+      <svg id="residual-legend" width="400" height="40"></svg>
+      <span id="selection-info"></span>
+      <button id="reset">Reset selection</button>
+    </div>
+  </header>
+
+  <main class="grid">
+    <section class="panel" id="map-panel">
+      <h2>Where Do Counties Beat or Miss Their Prediction?</h2>
+      <div class="chart" id="map"></div>
+    </section>
+
+    <section class="panel" id="pcp-panel">
+      <h2>County Profiles Across Measures</h2>
+      <div class="chart" id="pcp"></div>
+    </section>
+
+    <section class="panel" id="scatter-panel">
+      <h2>Predicted vs. Actual Life Expectancy</h2>
+      <div class="chart" id="scatter"></div>
+    </section>
+
+    <section class="panel" id="bar-panel">
+      <h2>What Is Different?</h2>
+      <div class="chart" id="bar"></div>
+    </section>
+
+    <section class="panel" id="biplot-panel">
+      <h2>Types of Exceptional Counties (PCA Biplot)</h2>
+      <div class="chart" id="biplot"></div>
+    </section>
+  </main>
+
+  <div id="tooltip"></div>
+  <script src="script.js"></script>
+</body>
+</html>
